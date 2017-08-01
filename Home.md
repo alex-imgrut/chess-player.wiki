@@ -1,8 +1,15 @@
 # Chess Player
 ## Overview
-One of the best ways to learn playing chess is to analyze other players'strategy. Problem is, game sequences are usually encoded like : 
-
-Chess Player is able to ingest chess games and replay them graphically step-by-step.
+One of the best ways to learn playing chess is to analyze other players'strategy. Problem is, game sequences are usually encoded like :
+1. e4 e5
+2. Nf3 d6
+3. d4 Bg4
+4. d4xe5 Bxf3
+5. Qxf3 d6xe5
+6. Bc4 Nf6
+7. ...
+which is kind of difficult to visualize, especially for a beginner.
+Idea for Chess Player is to provide a graphical way to visualize game sequences and be able to play them back and forth step-by-step.
 
 # Business requirements
 
