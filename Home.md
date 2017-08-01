@@ -11,9 +11,17 @@ Chess Player is able to ingest chess games and replay them graphically step-by-s
 6. Ability to start a game sequence from a state that is not the initial one (how to manage that?)
 7. Chess Player supports automatic play mode (e.g. configurable panorama)
 
-
 ## System requirements
 TBD
 
 ## Open points
 1. What notation(s) shall Chess Player support?
+
+# Architecture
+
+
+# Implementation
+
+## Sprint 1
+Objectives
+*
