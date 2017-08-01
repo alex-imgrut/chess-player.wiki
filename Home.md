@@ -20,7 +20,7 @@ TBD
 ## Technologies
 * C++
 * [SDL](https://www.libsdl.org/)
-* Visual Studio 2015
+* Visual Studio Community 2015 with Update 3
 * [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
 
 # Architecture
