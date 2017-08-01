@@ -22,7 +22,7 @@ Idea for Chess Player is to provide a graphical way to visualize game sequences 
 * GitHub
 * [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
 
-## Business use case
+## Business use cases
 1. Nominal use case : user loads a game sequence and plays it step-by-step (back and forth)
 2. Persistence : user loads a game, plays some steps and quits; later on user start the application and wants to retrieve it in the same state he left
 3. Robustness : invalid game sequences (syntax or semantic errors) are detected and raise an error
