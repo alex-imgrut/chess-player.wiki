@@ -16,4 +16,4 @@ Chess Player is able to ingest chess games and replay them graphically step-by-s
 TBD
 
 ## Open points
-TBD
+1. What notation(s) shall Chess Player support?
