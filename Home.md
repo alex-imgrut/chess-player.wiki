@@ -25,6 +25,9 @@ TBD
 * [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
 
 # Architecture
+## System architecture
+TBD
+## State machine
 TBD
 
 # Implementation
