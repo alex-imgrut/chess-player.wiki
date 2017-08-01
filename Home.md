@@ -24,8 +24,8 @@ TBD
 * GitHub
 * [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
 
-# Architecture
-## System architecture
+# System architecture
+## Block diagram
 TBD
 ## State machine
 TBD
