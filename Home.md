@@ -1,5 +1,4 @@
 # Chess Player
-## Overview
 One of the best ways to learn playing chess is to analyze other players'strategy.
 Problem is, game sequences are usually encoded with chess notations, like :
 
