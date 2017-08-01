@@ -1,6 +1,10 @@
-# Business requirements
-## Introduction
+# Chess Player
+## Overview
+One of the best ways to learn playing chess is to analyze other players'strategy. Problem is, game sequences are usually encoded like : 
+
 Chess Player is able to ingest chess games and replay them graphically step-by-step.
+
+# Business requirements
 
 ## Use cases
 1. Nominal use case : user loads a game sequence and plays it step-by-step (back and forth)
@@ -15,7 +19,7 @@ Chess Player is able to ingest chess games and replay them graphically step-by-s
 TBD
 
 ## Open points
-1. What notation(s) shall Chess Player support?
+1. What notation(s) shall Chess Player support? [Portable game notation](https://en.wikibooks.org/wiki/Chess/Sample_chess_game)
 
 ## Technologies
 * C++
