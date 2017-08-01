@@ -31,12 +31,6 @@ Idea for Chess Player is to provide a graphical way to visualize game sequences 
 6. Ability to start a game sequence from a state that is not the initial one (how to manage that?)
 7. Chess Player supports automatic play mode (e.g. configurable panorama)
 
-## System requirements
-TBD
-
-### Open points
-1. What notation(s) shall Chess Player support? [Portable game notation](https://en.wikibooks.org/wiki/Chess/Sample_chess_game)
-
 ## System architecture
 
 ### State machine
@@ -44,6 +38,12 @@ TBD
 
 ### Block diagram
 TBD
+
+### System requirements
+TBD
+
+#### Open points
+1. What notation(s) shall Chess Player support? [Portable game notation](https://en.wikibooks.org/wiki/Chess/Sample_chess_game)
 
 ## Implementation
 TBD
