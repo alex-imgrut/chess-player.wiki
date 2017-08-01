@@ -1,4 +1,4 @@
-# Chess Player
+# Business requirements
 ## Introduction
 Chess Player is able to ingest chess games and replay them graphically step-by-step.
 
