@@ -1,4 +1,6 @@
 # Chess Player
+
+## Introduction
 One of the best ways to learn playing chess is to analyze other players'strategy.
 Problem is, game sequences are usually encoded with chess notations, like :
 
@@ -13,9 +15,14 @@ Problem is, game sequences are usually encoded with chess notations, like :
 This kind of notation (there are several notations) is difficult to visualize, especially for a beginner.
 Idea for Chess Player is to provide a graphical way to visualize game sequences and be able to play them back and forth step-by-step.
 
-# Business requirements
+## Technologies
+* C++
+* [SDL](https://www.libsdl.org/)
+* Visual Studio Community 2015 with Update 3
+* GitHub
+* [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
 
-## Use cases
+## Business use case
 1. Nominal use case : user loads a game sequence and plays it step-by-step (back and forth)
 2. Persistence : user loads a game, plays some steps and quits; later on user start the application and wants to retrieve it in the same state he left
 3. Robustness : invalid game sequences (syntax or semantic errors) are detected and raise an error
@@ -27,30 +34,23 @@ Idea for Chess Player is to provide a graphical way to visualize game sequences 
 ## System requirements
 TBD
 
-## Open points
+### Open points
 1. What notation(s) shall Chess Player support? [Portable game notation](https://en.wikibooks.org/wiki/Chess/Sample_chess_game)
 
-## Technologies
-* C++
-* [SDL](https://www.libsdl.org/)
-* Visual Studio Community 2015 with Update 3
-* GitHub
-* [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
+## System architecture
 
-# System architecture
-
-## State machine
+### State machine
 TBD
 
-## Block diagram
+### Block diagram
 TBD
 
-# Implementation
+## Implementation
 TBD
 
-# Organization
+## Organization
 
-## Sprint 1 (01.08.2017-22.08.2017)
+### Sprint 1 (01.08.2017-22.08.2017)
 Objectives
 *Ramp-up Visual Studio, C++, SDL, unit testing
 *Define system architecture and state machine
