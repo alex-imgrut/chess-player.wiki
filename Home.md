@@ -24,9 +24,12 @@ TBD
 * [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
 
 # Architecture
-
+TBD
 
 # Implementation
+TBD
+
+# Organization
 
 ## Sprint 1 (01.08.2017-22.08.2017)
 Objectives
