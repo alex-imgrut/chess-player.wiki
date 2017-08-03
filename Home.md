@@ -17,7 +17,7 @@ Idea for Chess Player is to provide a graphical way to visualize game sequences 
 
 ## Technologies
 * C++
-* [SDL](https://www.libsdl.org/)
+* [SFML](https://www.sfml-dev.org/)
 * Visual Studio Community 2015 with Update 3
 * GitHub
 * [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
@@ -54,4 +54,3 @@ TBD
 Objectives
 * Ramp-up Visual Studio, C++, SFML, unit testing
 * Define system architecture and state machine
-* gggg
