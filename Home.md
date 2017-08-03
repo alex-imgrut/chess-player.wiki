@@ -52,5 +52,5 @@ TBD
 
 ### Sprint 1 (01.08.2017-22.08.2017)
 Objectives
-* Ramp-up Visual Studio, C++, SDL, unit testing
+* Ramp-up Visual Studio, C++, SFML, unit testing
 * Define system architecture and state machine
