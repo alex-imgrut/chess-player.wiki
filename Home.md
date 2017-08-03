@@ -54,3 +54,4 @@ TBD
 Objectives
 * Ramp-up Visual Studio, C++, SFML, unit testing
 * Define system architecture and state machine
+* gggg
