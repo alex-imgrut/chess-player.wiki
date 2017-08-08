@@ -46,7 +46,10 @@ TBD
 1. What notation(s) shall Chess Player support? [Portable game notation](https://en.wikibooks.org/wiki/Chess/Sample_chess_game)
 
 ## Implementation
-TBD
+
+### Graphical UI
+GUI is made of one single main screen following more or less this canvas:
+
 
 ## Organization
 
