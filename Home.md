@@ -50,7 +50,7 @@ TBD
 ### Graphical UI
 GUI is made of one single main screen following more or less this canvas:
 
-[[https://github.com/alex-imgrut/chess-player/doc/pics/main_screen.png|alt=Chess Player main screen]]
+[[https://github.com/alex-imgrut/chess-player/blob/master/doc/pics/main_screen.png|alt=Chess Player main screen]]
 
 ## Organization
 
