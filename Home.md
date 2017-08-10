@@ -43,7 +43,7 @@ TBD
 TBD
 
 #### Open points
-1. What notation(s) shall Chess Player support? [Portable game notation](https://en.wikibooks.org/wiki/Chess/Sample_chess_game)
+1. What notation(s) shall Chess Player support? [Portable game notation](https://en.wikipedia.org/wiki/Portable_Game_Notation)
 
 ## Implementation
 
