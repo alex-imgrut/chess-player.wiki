@@ -44,8 +44,8 @@ TBD
 
 #### Open points
 1. What notation(s) shall Chess Player support?
-*[Portable game notation](https://en.wikipedia.org/wiki/Portable_Game_Notation)
-*[Forsyth–Edwards Notation](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
+* [Portable game notation](https://en.wikipedia.org/wiki/Portable_Game_Notation)
+* [Forsyth–Edwards Notation](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
 
 ## Implementation
 
