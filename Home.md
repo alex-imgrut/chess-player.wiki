@@ -47,7 +47,7 @@ TBD
 * [SAN - Standard Algebraic Notation](https://en.wikipedia.org/wiki/Algebraic_notation_(chess))
 * [PGN - Portable Game Notation](https://en.wikipedia.org/wiki/Portable_Game_Notation)
 * [FEN - Forsyth–Edwards Notation](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
-
+* "Storing the starting position is accomplished with a SetUp tag and an FEN string using the definitions for traditional chess games"
 ## Implementation
 
 ### Graphical UI
