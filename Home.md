@@ -44,6 +44,7 @@ TBD
 
 #### Open points
 1. What notation(s) shall Chess Player support?
+* [Standard Algebraic Notation](https://en.wikipedia.org/wiki/Algebraic_notation_(chess))
 * [Portable game notation](https://en.wikipedia.org/wiki/Portable_Game_Notation)
 * [Forsyth–Edwards Notation](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
 
