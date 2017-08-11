@@ -22,7 +22,15 @@ Idea for Chess Player is to provide a graphical way to visualize game sequences 
 * GitHub
 * [Unit testing](https://www.codeproject.com/tips/1085171/how-to-do-unit-testing-with-cplusplus-in-visual-st)
 
-## Business use cases
+## Business
+
+### Notation
+* [SAN - Standard Algebraic Notation](https://en.wikipedia.org/wiki/Algebraic_notation_(chess))
+* [PGN - Portable Game Notation](https://en.wikipedia.org/wiki/Portable_Game_Notation)
+* [FEN - Forsyth–Edwards Notation](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
+* "Storing the starting position is accomplished with a SetUp tag and an FEN string using the definitions for traditional chess games"
+
+### Use cases
 1. Nominal use case : user loads a game sequence and plays it step-by-step (back and forth)
 2. Persistence : user loads a game, plays some steps and quits; later on user start the application and wants to retrieve it in the same state he left
 3. Robustness : invalid game sequences (syntax or semantic errors) are detected and raise an error
@@ -42,12 +50,6 @@ TBD
 ### System requirements
 TBD
 
-#### Open points
-1. What notation(s) shall Chess Player support?
-* [SAN - Standard Algebraic Notation](https://en.wikipedia.org/wiki/Algebraic_notation_(chess))
-* [PGN - Portable Game Notation](https://en.wikipedia.org/wiki/Portable_Game_Notation)
-* [FEN - Forsyth–Edwards Notation](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
-* "Storing the starting position is accomplished with a SetUp tag and an FEN string using the definitions for traditional chess games"
 ## Implementation
 
 ### Graphical UI
