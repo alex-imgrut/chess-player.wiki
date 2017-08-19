@@ -72,5 +72,5 @@ Objectives
 
 ### Sprint 2 (23.08.2017-13.09.2017)
 Objectives
-* Implement Board Drawer module
-* Implement Vector Generator module
+* Implement Board Drawer module (incl. documentation and unit tests)
+* Implement Vector Generator module (incl. documentation and unit tests)
