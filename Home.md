@@ -45,7 +45,8 @@ Idea for Chess Player is to provide a graphical way to visualize game sequences 
 TBD
 
 ### Block diagram
-TBD
+
+[[https://github.com/alex-imgrut/chess-player/blob/master/doc/pics/architecture.png|alt=System architecture]]
 
 ### System requirements
 TBD
