@@ -69,3 +69,8 @@ GUI is made of one single main screen following more or less this canvas:
 Objectives
 * Ramp-up Visual Studio, C++, SFML, unit testing
 * Define system architecture and state machine
+
+### Sprint 2 (23.08.2017-13.09.2017)
+Objectives
+* Implement Board Drawer module
+* Implement Vector Generator module
