@@ -48,7 +48,7 @@ TBD
 [[https://github.com/alex-imgrut/chess-player/blob/master/doc/pics/architecture.png|alt=System architecture]]
 
 Each block has a specific role:
-* **Engine** : this is the core module, containing main process and reacting to events
+* **Engine** : this is the core module, containing main process and reacting to events (it is also responsible for drawing the main panel)
 * **Games Manager** : that module is called to load/save game sequences (game sequences are saved to files and can be re-loaded)
 * **Vector Generator** : a game sequence is represented internally as a vector of successive positions, this module is responsible for converting a PGN representation into a position vector
 * **Board Drawer** : this module is responsible for drawing the chess board according to a position vector, it is called each time the user clicks on next or previous buttons
@@ -58,10 +58,19 @@ TBD
 
 ## Implementation
 
-### Graphical UI
+### Engine
 GUI is made of one single main screen following more or less this canvas:
 
 [[https://github.com/alex-imgrut/chess-player/blob/master/doc/pics/main_screen.png|alt=Chess Player main screen]]
+
+### Games Manager
+TBD
+
+### Vector Generator
+TBD
+
+### Board Drawer
+TBD
 
 ## Organization
 
